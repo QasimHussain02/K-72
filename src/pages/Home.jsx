@@ -8,7 +8,7 @@ const Home = () => {
       <div className="h-screen w-screen fixed">
         <Video />
       </div>
-      <div className="h-screen w-screen flex flex-col justify-between items-center relative text-white font-[font1]">
+      <div className="h-screen w-screen flex flex-col overflow-hidden pb-5 justify-between items-center relative text-white font-[font1]">
         <HeroText />
         <BottomText />
       </div>
